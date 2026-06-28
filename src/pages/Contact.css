@@ -1,0 +1,280 @@
+/* ===========================
+   CONTACT PAGE
+=========================== */
+
+.contact-page {
+  padding: 120px 8%;
+  background: #ffffff;
+}
+
+.container {
+  max-width: 1400px;
+  margin: auto;
+}
+
+/* ===========================
+   HEADER
+=========================== */
+
+.contact-header {
+  text-align: center;
+  margin-bottom: 80px;
+}
+
+.contact-header span {
+  color: #D4AF37;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.contact-header h1 {
+  font-size: 58px;
+  color: #5A3E36;
+  margin: 20px 0;
+  line-height: 1.2;
+}
+
+.contact-header p {
+  max-width: 720px;
+  margin: auto;
+  font-size: 19px;
+  color: #666;
+  line-height: 1.8;
+}
+
+/* ===========================
+   MAIN BOX
+=========================== */
+
+.contact-box {
+  display: grid;
+  grid-template-columns: 430px 1fr;
+  gap: 45px;
+}
+
+/* ===========================
+   LEFT PANEL
+=========================== */
+
+.contact-left {
+  background: #5A3E36;
+  color: white;
+  border-radius: 30px;
+  padding: 45px;
+}
+
+.left-top {
+  margin-bottom: 35px;
+}
+
+.left-top h2 {
+  font-size: 34px;
+  margin-bottom: 15px;
+}
+
+.left-top p {
+  color: #ddd;
+  line-height: 1.8;
+}
+
+/* Contact Items */
+
+.contact-item {
+  display: flex;
+  gap: 18px;
+  margin-bottom: 30px;
+}
+
+.contact-item .icon {
+  min-width: 60px;
+  height: 60px;
+  background: rgba(255,255,255,.1);
+  border-radius: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #D4AF37;
+}
+
+.contact-item h4 {
+  margin-bottom: 8px;
+  font-size: 19px;
+}
+
+.contact-item span {
+  color: #ddd;
+  line-height: 1.7;
+  font-size: 15px;
+}
+
+/* Offices */
+
+.office-grid {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 15px;
+  margin-top: 40px;
+}
+
+.office {
+  background: rgba(255,255,255,.08);
+  border: 1px solid rgba(255,255,255,.1);
+  border-radius: 18px;
+  text-align: center;
+  padding: 20px;
+  transition: .35s;
+}
+
+.office:hover {
+  background: #D4AF37;
+  color: #000;
+  transform: translateY(-5px);
+}
+
+.office h5 {
+  font-size: 19px;
+  margin-bottom: 8px;
+}
+
+.office p {
+  font-size: 14px;
+}
+
+/* ===========================
+   RIGHT PANEL
+=========================== */
+
+.contact-right {
+  background: #FFF9F6;
+  border-radius: 30px;
+  padding: 50px;
+  border: 1px solid #eee;
+}
+
+.form-header {
+  margin-bottom: 35px;
+}
+
+.form-header span {
+  color: #D4AF37;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.form-header h2 {
+  color: #5A3E36;
+  font-size: 42px;
+  margin-top: 12px;
+}
+
+/* ===========================
+   FORM
+=========================== */
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.two-column {
+  display: grid;
+  grid-template-columns: repeat(2,1fr);
+  gap: 20px;
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  padding: 18px 22px;
+  border: 1px solid #ddd;
+  border-radius: 16px;
+  font-size: 16px;
+  background: white;
+  color: #444;
+  outline: none;
+  transition: .3s;
+  font-family: inherit;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  border-color: #D4AF37;
+  box-shadow: 0 0 0 4px rgba(212,175,55,.15);
+}
+
+textarea {
+  resize: none;
+}
+
+/* Button */
+
+form button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  border: none;
+  cursor: pointer;
+  background: #5A3E36;
+  color: white;
+  padding: 18px;
+  border-radius: 16px;
+  font-size: 17px;
+  font-weight: 600;
+  transition: .35s;
+}
+
+form button:hover {
+  background: #D4AF37;
+  color: #000;
+  transform: translateY(-4px);
+}
+
+/* ===========================
+   RESPONSIVE
+=========================== */
+
+@media (max-width:1100px) {
+
+  .contact-box {
+    grid-template-columns: 1fr;
+  }
+
+}
+
+@media (max-width:768px) {
+
+  .contact-page {
+    padding: 80px 6%;
+  }
+
+  .contact-header h1 {
+    font-size: 40px;
+  }
+
+  .contact-header p {
+    font-size: 17px;
+  }
+
+  .two-column {
+    grid-template-columns: 1fr;
+  }
+
+  .office-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .contact-left,
+  .contact-right {
+    padding: 35px;
+  }
+
+  .form-header h2 {
+    font-size: 32px;
+  }
+
+}

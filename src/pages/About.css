@@ -1,0 +1,95 @@
+/*=========================
+ABOUT HERO
+=========================*/
+
+.about-hero{
+
+padding:180px 8% 120px;
+
+background:linear-gradient(135deg,#FFF9F6,#F8E8E8);
+
+text-align:center;
+
+}
+
+.about-hero span{
+
+display:inline-block;
+
+color:#D4AF37;
+
+font-weight:700;
+
+letter-spacing:3px;
+
+margin-bottom:20px;
+
+text-transform:uppercase;
+
+}
+
+.about-hero h1{
+
+font-size:72px;
+
+max-width:1000px;
+
+margin:auto;
+
+line-height:1.15;
+
+color:#5A3E36;
+
+margin-bottom:30px;
+
+}
+
+.about-hero p{
+
+max-width:750px;
+
+margin:auto;
+
+font-size:20px;
+
+line-height:1.9;
+
+color:#666;
+
+}
+
+/*=========================
+RESPONSIVE
+=========================*/
+
+@media(max-width:992px){
+
+.about-hero h1{
+
+font-size:52px;
+
+}
+
+}
+
+@media(max-width:768px){
+
+.about-hero{
+
+padding:150px 5% 80px;
+
+}
+
+.about-hero h1{
+
+font-size:38px;
+
+}
+
+.about-hero p{
+
+font-size:17px;
+
+}
+
+}
